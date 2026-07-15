@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marrakech Unveiled - Premium Web Design Proposal Deck</title>
+  <meta name="description" content="A curated collection of 30 premium, multilingual website design proposals for authentic local restaurants and salons in Marrakech.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Core Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. DEVELOPER / DESIGNER MASTER HUD
+       ========================================== -->
+  <div id="hub-view">
+    <div class="hub-container">
+      
+      <!-- Hub Header -->
+      <header class="hub-header">
+        <h1 class="hub-title">Marrakech <span>Unveiled</span></h1>
+        <p class="hub-subtitle">
+          30 Premium Multilingual Web Design Proposals & Proposals. Select a local restaurant or salon below to open their tailored high-conversion landing page.
+        </p>
+      </header>
+
+      <!-- Search and Filter Controls -->
+      <div class="controls-bar">
+        <!-- Search Input -->
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="search-input" class="search-input" placeholder="Search by business name, location, or phone...">
+        </div>
+        
+        <!-- Category Filters -->
+        <div class="filter-group">
+          <button class="filter-btn active" data-filter="all">🌟 All Proposals</button>
+          <button class="filter-btn" data-filter="restaurant">🍴 Restaurants</button>
+          <button class="filter-btn" data-filter="salon">✨ Salons & Spas</button>
+        </div>
+      </div>
+
+      <!-- Business Proposals Grid -->
+      <main class="cards-grid" id="cards-grid">
+        <!-- Javascript renders cards dynamically here -->
+      </main>
+
+    </div>
+  </div>
+
+  <!-- ==========================================
+       2. STANDALONE PROPOSAL PREVIEW VIEW
+       ========================================== -->
+  <div id="preview-view" class="hidden">
+    <!-- Dynamic client landing page injected here by main.js -->
+  </div>
+
+  <!-- ==========================================
+       3. DESIGNER B2B PITCH ASSISTANT DRAWER
+       ========================================== -->
+  <div id="pitch-drawer">
+    <div class="drawer-header">
+      <h4 class="drawer-title">B2B Pitch Assistant</h4>
+      <button class="drawer-close" id="drawer-close-btn">&times;</button>
+    </div>
+    
+    <div class="pitch-client-name" id="drawer-client-name">Business Name</div>
+    
+    <div class="pitch-section">
+      <h5 class="pitch-label">Current Offline Status</h5>
+      <p class="pitch-text" id="pitch-current-status">Loading details...</p>
+    </div>
+
+    <div class="pitch-section">
+      <h5 class="pitch-label">B2B Core Sales Angle</h5>
+      <p class="pitch-text" id="pitch-angle">Loading details...</p>
+    </div>
+
+    <div class="pitch-section">
+      <h5 class="pitch-label">Ideal Target Audience</h5>
+      <p class="pitch-text" id="pitch-audience">Loading details...</p>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       4. CLIENT LEAD RESERVATION MODAL SHEET
+       ========================================== -->
+  <div id="booking-modal">
+    <!-- Injected dynamically by main.js to allow multilingual toggling -->
+  </div>
+
+  <!-- ==========================================
+       SCRIPTS INJECTION
+       ========================================== -->
+  <!-- Database containing copywriting and tokens -->
+  <script src="js/db.js"></script>
+  <!-- Application Core Router and Layout Controller -->
+  <script src="js/main.js"></script>
+</body>
+</html>
